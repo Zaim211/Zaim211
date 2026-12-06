@@ -10,7 +10,7 @@ Based in Marrakech, Morocco 🇲🇦 · Available for remote work and freelance 
 <a href="https://portfolio-titazaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:yousseftitazaim@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://x.com/titaytech"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+
 
 </div>
 
@@ -152,6 +152,6 @@ I'm open to full stack, front-end and mobile roles, as well as freelance project
 
 📧 **yousseftitazaim@gmail.com**
 
-<a href="https://portfolio-titazaim.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/">LinkedIn</a> · <a href="https://x.com/titaytech">X / Twitter</a>
+<a href="https://portfolio-titazaim.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/">LinkedIn</a> 
 
 </div>
