@@ -1,84 +1,156 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<div align="center">
 
-###
+# Hi, I'm Youssef Titazaim 👋
 
-<p align="left">My name is Youssef TITAZAIM and I'm a Software Engineer from Morocco.</p>
+### Full Stack & Mobile Developer · React · Next.js · Node.js · React Native
 
-###
+I build and ship production web and mobile apps for real clients, end to end.
+Based in Marrakech, Morocco 🇲🇦 · Available for remote work and freelance projects.
 
-<h2 align="left">About me</h2>
+<a href="https://portfolio-titazaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yousseftitazaim@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://x.com/titaytech"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
-###
+</div>
 
-<p align="left"><br>✨ I am a dedicated and passionate full-stack developer with a strong background in full-stack development. My expertise spans across both front-end and back-end technologies, enabling me to build comprehensive and robust web applications. I thrive in dynamic and collaborative environments, always eager to take on new challenges and expand my skill set. My tech stack includes MERN Stack, Next.js, React Native, ViteJS, and Web3.
+---
 
+## 🧑‍💻 About me
 
+I'm a full stack and mobile developer with **2+ years of professional experience**, retrained from a scientific background (Materials Science). I design and deliver applications on my own, from database to UI, and I care about clean interfaces, performance, and shipping fast.
 
+- 🏢 Built a **French-language B2B CRM** for an insurance broker (React, Node.js, MongoDB, Redis)
+- 📱 Published a **wellness app on Google Play** (React Native, Expo, Firebase)
+- 🤖 Integrated an **AI chatbot** with live customer data and outbound calls via webhooks
+- 🛒 Built a **MERN e-commerce platform** with Stripe payments
+- 🗣️ Languages: Arabic (native) · French (B2+) · English (B2+)
 
+---
 
+## 🛠️ Tech stack
 
-<br></p>
+**Front-end**
 
-###
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
-<h2 align="left">Skills and Technologies</h2>
+**Back-end & databases**
 
-###
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-- **Programming Languages:**
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="20" alt="python logo"  /> Python
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="20" alt="javascript logo"  /> JavaScript
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="20" alt="c logo"  /> C
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="20" alt="shell scripting logo"  /> Shell Scripting
+**DevOps & tools**
 
-- **Frameworks:**
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="20" alt="flask logo"  /> Flask
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="20" alt="express logo"  /> Express
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
-- **Databases:**
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="20" alt="mysql logo"  /> MySQL
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="20" alt="mongodb logo"  /> MongoDB
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="20" alt="redis logo"  /> Redis
+---
 
-- **Server Management:**
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="20" alt="nginx logo"  /> Nginx
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haproxy/haproxy-original.svg" height="20" alt="haproxy logo"  /> HAProxy
+## 💼 Professional work
 
-- **Version Control:**
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="20" alt="git logo"  /> Git
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="20" alt="github logo"  /> Github
-  - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  /> Docker
+| Project | What I built | Stack |
+|---|---|---|
+| **Assurnous CRM** (insurance broker) | Complete B2B CRM in French: sales pipeline, task automation, RBAC, real-time notifications, analytics dashboard. Replaced the client's previous Bubble CRM. | React · Node.js · MongoDB · Redis |
+| **Wellness mobile app** (startup) | iOS and Android app on Google Play with gamification (points, streaks, badges), push notifications, REST API and an admin CRM. | React Native · Expo · Express · MongoDB · Firebase |
+| **AI agent & automation** | Chatbot inside a CRM dashboard that handles routine customer interactions and triggers outbound calls through webhooks. | React · Node.js · MongoDB · Webhooks |
+| **E-commerce platform** | Responsive store with Stripe payments, JWT authentication, product management and real-time order tracking. | MERN · Stripe · shadcn/ui |
+| **PrepPeer** (startup) | Interview-preparation platform used by hundreds of students. | MERN · Tailwind CSS |
 
-###
+> Client projects are private, so code isn't public. Details are available on request.
 
-<h2 align="left">Projects</h2>
+---
 
-###
+## 🚀 Featured open projects
 
-- **[HostMe](https://hostme-application.vercel.app/)**: An innovative platform reimagining the concept of hosting guests in residential spaces. Features include user authentication, search and filter for places, detailed listings with images, hosting management, image uploads to S3, and responsive design.
-- **[Job IT](https://scann-application.vercel.app/)**: Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location, saving you time and effort in your job search.
-- **[Event App](https://evently9.me/)**: Full-stack platform for managing events. It serves as a hub, spotlighting diverse events taking place globally. Featuring seamless payment processing through Stripe, you have the capability to purchase tickets for any event or even initiate and manage your own events.
-- **[Gym App](https://app-gym-titay.netlify.app/)**: Modern React 18 Fitness Exercises App With APIs. Introducing my state-of-the-art Fitness Exercises App built on Modern React 18! Elevate your workout routine with cutting-edge features and a seamless user experience. Craft personalized exercise plans, explore a vast library of fitness routines.
-- **[Social Media App](https://titay-app-social-media.vercel.app/)**: Experience the next level of social connectivity with my Full Stack Social Media App. Built using cutting-edge technologies including React JS for dynamic user interfaces, Appwrite for backend simplicity, and Tailwind CSS for sleek design, our app delivers a seamless and responsive social experience.
-- **[Music App](https://6560d9936234c40579e42467--spiffy-mousse-c59935.netlify.app/)**: Music-App it's application, inspired by  YouTube and created with React JS. This platform offers users the freedom to explore and engage with a diverse range of content seamlessly. A project developed with a passion for user-centric design and free accessibility, it stands as a testament to my skills in creating engaging and dynamic web applications.
-- **[Car Rent](https://cars-showcase-mu-beige.vercel.app/)**: Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 <a href="https://hostme-application.vercel.app/">HostMe</a></h3>
+      Platform to host guests in residential spaces: authentication, search and filters, detailed listings, hosting management, image uploads to S3.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎟️ <a href="https://evently9.me/">Evently</a></h3>
+      Full stack event platform: browse events, buy tickets with Stripe, create and manage your own events.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 <a href="https://scann-application.vercel.app/">Job IT</a></h3>
+      Job search app with estimated salary ranges and location-based results.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚗 <a href="https://cars-showcase-mu-beige.vercel.app/">Car Rent</a></h3>
+      Search, book and manage car rentals from multiple providers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 <a href="https://titay-app-social-media.vercel.app/">Social Media App</a></h3>
+      React and Appwrite social app with a responsive Tailwind CSS interface.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏋️ <a href="https://app-gym-titay.netlify.app/">Gym App</a></h3>
+      React 18 fitness app with an exercise library and API integration.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://6560d9936234c40579e42467--spiffy-mousse-c59935.netlify.app/">Music App</a></h3>
+      YouTube-inspired music app built with React.
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
+</table>
 
-###
+---
 
-<h2 align="left">Connect with Me</h2>
+## 📊 GitHub stats
 
-###
+<div align="center">
 
-- [Portfolio](https://portfolio-titazaim.vercel.app/)
-- [LinkedIn](https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/)
-- [Twitter](https://x.com/titaytech)
-- [Email](mailto:yousseftitazaim@gmail.com)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
+</div>
 
-### 
+---
 
+## 🎓 Education & certifications
 
-<h2 align="left">Feedback and Collaboration</h2>
+- **Software Engineering Program (Holberton curriculum)**, ALX Africa (2023 – 2024)
+- **Bachelor's degree in Materials Science**, Cadi Ayyad University, Marrakech (2014 – 2018)
+- freeCodeCamp: Back-End Development and APIs · Front-End Development Libraries · JavaScript Algorithms and Data Structures · Responsive Web Design
+- Cisco: English for IT 1 & 2 · Udemy: The Ultimate MySQL Bootcamp
 
-<p align="left">Feel free to reach out to me for collaboration opportunities or if you have any feedback or suggestions on my projects. I'm always open to new ideas and partnerships!</p>
+---
 
+## 🤝 Let's work together
+
+I'm open to full stack, front-end and mobile roles, as well as freelance projects. If you have an idea, a product to build, or feedback on my work, reach out:
+
+<div align="center">
+
+📧 **yousseftitazaim@gmail.com**
+
+<a href="https://portfolio-titazaim.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/">LinkedIn</a> · <a href="https://x.com/titaytech">X / Twitter</a>
+
+</div>
