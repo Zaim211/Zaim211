@@ -127,8 +127,8 @@ I'm a full stack and mobile developer with **2+ years of professional experience
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Zaim211&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaim211&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 </div>
 
@@ -151,6 +151,6 @@ I'm open to full stack, front-end and mobile roles, as well as freelance project
 
 📧 **yousseftitazaim@gmail.com**
 
-<a href="https://portfolio-titazaim.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/">LinkedIn</a> · <a href="https://x.com/titaytech">X / Twitter</a>
+<a href="https://portfolio-titazaim.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/youssef-titazaim-%F0%9F%92%BB-0a6703180/">LinkedIn</a> 
 
 </div>
